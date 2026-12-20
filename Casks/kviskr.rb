@@ -1,11 +1,11 @@
 cask "kviskr" do
-  version "0.7.1"
-  sha256 "29ff88ee68301e652e1f4b7e58a041259cdfb563c95caed1522c2e73729c37ef"
+  version "0.8.0"
+  sha256 "4c0906b5a8446e60397804504e6f46e8b97682ac8cddd81dccae81da8e84a537"
 
   url "https://github.com/andyarntsen-alt/kviskr-downloads/releases/download/v#{version}/Kviskr.dmg"
   name "Kviskr"
   desc "Norsk diktering og tale til tekst med lokal NB-Whisper"
-  homepage "https://kviskr.no/"
+  homepage "https://kviskr.no"
 
   livecheck do
     url "https://kviskr.no/api/appcast.xml"
