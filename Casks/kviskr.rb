@@ -1,6 +1,6 @@
 cask "kviskr" do
-  version "0.8.0"
-  sha256 "4c0906b5a8446e60397804504e6f46e8b97682ac8cddd81dccae81da8e84a537"
+  version "0.8.1"
+  sha256 "9324e6489e2e11c74ae0d1fdbb9bdf84b430b8ac2f1a56b105059671727abf6d"
 
   url "https://github.com/andyarntsen-alt/kviskr-downloads/releases/download/v#{version}/Kviskr.dmg"
   name "Kviskr"
